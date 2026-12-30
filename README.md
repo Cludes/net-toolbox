@@ -19,3 +19,7 @@ Static site -> Cloudflare Pages project `net-toolbox` via GitHub Action on push 
 (secrets `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`).
 
 Live: https://net-toolbox.pages.dev
+
+## Licence
+
+Copyright (c) 2026 Cludes. All rights reserved. This project is not open source: you may read the code and run it privately for yourself, but you may not copy, re-host, rebrand or reuse any part of it without written permission. Third-party material stays under its owners' terms. See [LICENSE](LICENSE) for the full terms.
